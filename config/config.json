@@ -1,0 +1,203 @@
+{
+  "search": {
+    "titles_priority_high": [
+      "Manual QA Tester",
+      "QA Tester",
+      "QA Analyst",
+      "QA Engineer",
+      "Software QA Engineer",
+      "Test Engineer"
+    ],
+    "titles_priority_medium": [
+      "QA Automation Engineer",
+      "Junior QA Automation Engineer",
+      "Associate QA Engineer",
+      "Automation Test Engineer",
+      "Software Test Engineer",
+      "Quality Engineer"
+    ],
+    "locations_include": [
+      "California",
+      "San Francisco Bay Area",
+      "San Francisco, CA",
+      "San Jose, CA",
+      "San Mateo, CA",
+      "Sunnyvale, CA",
+      "Mountain View, CA",
+      "Santa Clara, CA",
+      "Redwood City, CA",
+      "Palo Alto, CA",
+      "Menlo Park, CA",
+      "Fremont, CA",
+      "Cupertino, CA",
+      "San Diego, CA",
+      "Aliso Viejo, CA"
+    ],
+    "locations_exclude": [],
+    "keywords_strong": [
+      "manual testing",
+      "regression testing",
+      "functional testing",
+      "exploratory testing",
+      "test cases",
+      "test plans",
+      "bug reporting",
+      "bug tracking",
+      "jira",
+      "api testing",
+      "postman",
+      "mobile testing",
+      "android",
+      "ios",
+      "devices",
+      "hardware",
+      "xr",
+      "vr",
+      "ar",
+      "playwright",
+      "selenium",
+      "appium",
+      "python",
+      "typescript",
+      "automation"
+    ],
+    "keywords_medium": [
+      "quality assurance",
+      "web testing",
+      "cross-browser",
+      "validation",
+      "debugging",
+      "logs",
+      "test execution",
+      "software testing",
+      "rest api",
+      "json",
+      "adb",
+      "logcat",
+      "device testing",
+      "firmware",
+      "vs code",
+      "ci",
+      "qa processes"
+    ],
+    "keywords_negative": [
+      "senior",
+      "staff",
+      "principal",
+      "lead",
+      "architect",
+      "manager",
+      "sdet",
+      "8+ years",
+      "10+ years",
+      "people management",
+      "build automation framework from scratch",
+      "system design",
+      "platform architecture",
+      "deep backend",
+      "distributed systems",
+      "principal-level",
+      "tech lead"
+    ],
+    "company_priority_high": [
+      "Roblox",
+      "Verkada",
+      "Meta"
+    ],
+    "company_priority_medium": [
+      "Apple",
+      "Planet",
+      "Sony Interactive Entertainment"
+    ]
+  },
+  "sources": {
+    "greenhouse_boards": [
+      "roblox",
+      "verkada",
+      "Mill",
+      "fireworksai",
+      "arkoselabs",
+      "gingerlabsinc",
+      "sonyinteractiveentertainmentglobal",
+      "planetlabs"
+    ],
+    "lever_companies": [
+      "teleo",
+      "mistral",
+      "pivotal",
+      "mashgin",
+      "hive"
+    ],
+    "manual_links_csv": "data/manual_links.csv",
+    "enable_seed_discovery": true,
+    "max_jobs_per_board": 100,
+    "skip_boards_after_failures": 3,
+    "retry_failed_boards_after_days": 7,
+    "use_allowlist_only": false,
+    "greenhouse_allowlist": [
+      "roblox",
+      "verkada",
+      "sonyinteractiveentertainmentglobal"
+    ],
+    "lever_allowlist": [
+      "teleo",
+      "mistral",
+      "hive"
+    ]
+  },
+  "scoring": {
+    "title_high_weight": 26,
+    "title_medium_weight": 20,
+    "keyword_strong_weight": 7,
+    "keyword_medium_weight": 3,
+    "keyword_negative_weight": -14,
+    "bay_area_weight": 12,
+    "remote_weight": 8,
+    "manual_qa_bonus": 18,
+    "automation_qa_bonus": 18,
+    "mobile_devices_bonus": 16,
+    "xr_bonus": 14,
+    "api_bonus": 10,
+    "playwright_bonus": 8,
+    "typescript_bonus": 6,
+    "duplicate_penalty": -100,
+    "minimum_score_to_export": 22
+  },
+  "resumes": {
+    "manual_qa": {
+      "label": "Manual QA Resume",
+      "path": "data/resumes/manual_qa_resume.pdf"
+    },
+    "automation_qa": {
+      "label": "Automation QA Resume",
+      "path": "data/resumes/automation_qa_resume.pdf"
+    },
+    "mobile_devices_qa": {
+      "label": "Mobile / Devices QA Resume",
+      "path": "data/resumes/mobile_devices_qa_resume.pdf"
+    },
+    "xr_qa": {
+      "label": "XR / AR / VR QA Resume",
+      "path": "data/resumes/xr_qa_resume.pdf"
+    }
+  },
+  "output": {
+    "sqlite_path": "data/jobs.db",
+    "csv_path": "data/output/daily_digest.csv",
+    "application_history_csv_path": "data/output/application_history.csv",
+    "max_rows": 100,
+    "export_statuses": [
+      "New",
+      "Saved"
+    ],
+    "export_only_unseen": false,
+    "max_per_fit_lane": {
+      "manual_qa": 10,
+      "automation_qa": 10,
+      "mobile_devices": 10,
+      "xr": 8,
+      "mixed": 8,
+      "weak_match": 0
+    }
+  }
+}

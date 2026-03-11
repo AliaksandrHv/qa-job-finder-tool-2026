@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+
+# Local data
+data/jobs.db
+data/manual_links.csv
+data/output/*.csv
+data/output/*.db
+data/output/*.sqlite*
+data/resumes/*
+streamlit_*.log
+
+# Keep safe examples in the repo
+!data/manual_links.example.csv
+!data/output/daily_digest.example.csv
+!data/resumes/README.md

@@ -1,0 +1,4 @@
+company,title,location,job_url,notes,status,found_date
+Example Company,QA Engineer,"San Francisco, CA",https://www.linkedin.com/jobs/view/example1,Example note for a manual review item,New,2026-03-10
+Sample Devices Co,Software QA Engineer - Mobile,"Cupertino, CA",https://www.linkedin.com/jobs/view/example2,Example mobile/device-oriented lead,New,2026-03-10
+Demo Automation Inc,QA Automation Engineer,"San Jose, CA",https://www.linkedin.com/jobs/view/example3,Example automation-oriented lead,Saved,2026-03-10
